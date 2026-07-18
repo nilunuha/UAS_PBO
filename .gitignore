@@ -1,0 +1,11 @@
+# Dart/Flutter generated files
+.dart_tool/
+.pub-cache/
+build/
+
+# Generated dependency lock (not needed for source repo)
+pubspec.lock
+
+# OS / editor files
+.DS_Store
+*.swp
