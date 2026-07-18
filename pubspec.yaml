@@ -1,0 +1,5 @@
+name: project_uas
+description: UAS PBO - Sistem Reservasi Hotel (Dart CLI) + Multi-Agent System
+version: 1.0.0
+environment:
+  sdk: '>=3.0.0 <4.0.0'
