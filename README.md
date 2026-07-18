@@ -1,10 +1,10 @@
-# Project UAS PBO - Sistem Reservasi Hotel (Dart CLI) + Multi-Agent System
+# UAS PBO - Sistem Reservasi Hotel (Dart CLI) + Multi-Agent System
 
 ## Identitas
-- **Nama**: __NAMA_LENGKAP__
-- **NIM**: __NIM__
+- **Nama**: Muhammad Ulinnuha
+- **NIM**: 251240001576
 - **Mata Kuliah**: Pemrograman Berorientasi Objek (Dart)
-- **Semester**: 3
+- **Semester**: 2
 
 ## Tema Aplikasi
 Sistem Reservasi Hotel berbasis terminal (CLI) yang diorkestrasi oleh
